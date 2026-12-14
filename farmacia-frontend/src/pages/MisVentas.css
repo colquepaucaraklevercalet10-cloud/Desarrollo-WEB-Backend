@@ -1,0 +1,91 @@
+.mis-ventas-container {
+  width: 100%;
+}
+
+.mis-ventas-container > .titulo-seccion {
+  margin-bottom: 20px;
+}
+
+.resumen-tarjetas {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 280px));
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.tarjeta-kpi {
+  background: #ffffff;
+  padding: 18px 20px;
+  border-radius: 8px;
+  border: 1px solid var(--border-color);
+  border-top: 3px solid var(--primary);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.kpi-etiqueta {
+  font-size: 0.76rem;
+  color: var(--text-light);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.kpi-valor {
+  font-size: 1.65rem;
+  font-weight: 700;
+  color: var(--text-main);
+  font-variant-numeric: tabular-nums;
+}
+
+.tabla-panel {
+  background: #ffffff;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  overflow-x: auto;
+}
+
+.tabla-mis-ventas {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-variant-numeric: tabular-nums;
+}
+
+.tabla-mis-ventas th {
+  padding: 11px 14px;
+  font-size: 0.73rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-light);
+  background-color: var(--panel-bg);
+  border-bottom: 1px solid var(--border-color);
+}
+
+.tabla-mis-ventas td {
+  padding: 13px 14px;
+  border-bottom: 1px solid #eef6f5;
+  font-size: 0.88rem;
+  color: var(--text-main);
+  vertical-align: top;
+}
+
+.tabla-mis-ventas tbody tr:hover {
+  background-color: #f8fcfc;
+}
+
+.lista-detalle {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 0.86rem;
+  color: var(--text-light);
+}
+
+.monto-total {
+  font-weight: 600;
+  color: var(--primary-dark);
+}

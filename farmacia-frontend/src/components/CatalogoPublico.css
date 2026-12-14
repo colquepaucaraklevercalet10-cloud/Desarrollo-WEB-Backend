@@ -1,0 +1,254 @@
+.catalogo-seccion {
+  background-color: #f8fafc;
+  padding: 70px 40px;
+}
+
+.catalogo-contenedor {
+  max-width: 1180px;
+  margin: 0 auto;
+}
+
+.catalogo-cabecera {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.catalogo-subtitulo {
+  color: var(--primary);
+  font-weight: 700;
+  letter-spacing: 2px;
+  font-size: 0.85rem;
+}
+
+.catalogo-cabecera h2 {
+  font-size: 2.3rem;
+  color: #0f172a;
+  margin: 8px 0 10px;
+}
+
+.catalogo-cabecera p {
+  color: var(--text-light);
+  font-size: 1rem;
+}
+
+.catalogo-tabs {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+}
+
+.tab-btn {
+  padding: 14px 32px;
+  border-radius: 30px;
+  border: 2px solid var(--primary);
+  background-color: white;
+  color: var(--primary);
+  font-weight: 700;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.tab-btn:hover {
+  background-color: #ecfeff;
+}
+
+.tab-btn.activa {
+  background-color: var(--primary);
+  color: white;
+  box-shadow: 0 6px 16px rgba(0, 212, 200, 0.3);
+}
+
+.catalogo-barra-filtros {
+  background-color: white;
+  padding: 18px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  display: grid;
+  grid-template-columns: 2fr 1.2fr 1fr;
+  gap: 14px;
+  margin-bottom: 20px;
+}
+
+.catalogo-buscador,
+.catalogo-select {
+  padding: 12px 14px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  outline: none;
+  background-color: white;
+  color: var(--text-main);
+}
+
+.catalogo-buscador:focus,
+.catalogo-select:focus {
+  border-color: var(--primary);
+}
+
+.catalogo-resultados-info {
+  font-size: 0.9rem;
+  color: var(--text-light);
+  margin-bottom: 20px;
+}
+
+.catalogo-vacio {
+  background-color: white;
+  padding: 40px;
+  text-align: center;
+  border-radius: 12px;
+  color: var(--text-light);
+  border: 1px dashed #cbd5e1;
+}
+
+.catalogo-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 22px;
+}
+
+.producto-card {
+  background-color: white;
+  border-radius: 12px;
+  padding: 22px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.05);
+  border-top: 4px solid var(--primary);
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.producto-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.09);
+}
+
+.card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.card-lab {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--primary-hover);
+  text-transform: uppercase;
+}
+
+.card-estado {
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 20px;
+  white-space: nowrap;
+}
+
+.estado-disponible {
+  background-color: #ccfbf1;
+  color: #0f766e;
+}
+
+.estado-bajo {
+  background-color: #fef3c7;
+  color: #b45309;
+}
+
+.estado-agotado {
+  background-color: #fee2e2;
+  color: #dc2626;
+}
+
+.card-titulo {
+  font-size: 1.2rem;
+  color: #0f172a;
+  margin-bottom: 4px;
+}
+
+.card-presentacion {
+  font-size: 0.85rem;
+  color: var(--text-light);
+  margin-bottom: 12px;
+}
+
+.card-descripcion {
+  font-size: 0.92rem;
+  color: var(--text-main);
+  line-height: 1.5;
+  flex-grow: 1;
+  margin-bottom: 18px;
+}
+
+.card-pie {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid #f1f5f9;
+  padding-top: 12px;
+}
+
+.card-precio {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--primary-hover);
+}
+
+.card-stock-texto {
+  font-size: 0.85rem;
+  color: var(--text-light);
+}
+
+@media (max-width: 768px) {
+  .catalogo-barra-filtros {
+    grid-template-columns: 1fr;
+  }
+}
+.card-media-fila {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 12px;
+}
+
+.card-thumb-box {
+  width: 68px;
+  height: 68px;
+  border-radius: 8px;
+  border: 1px solid var(--border-color);
+  background-color: #f4fafa;
+  overflow: hidden;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.card-thumb {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.card-media-info {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.card-media-info .card-presentacion {
+  margin-bottom: 0;
+}
+
+.producto-foto {
+  width: 100%;
+  height: 130px;
+  object-fit: contain;
+  border-radius: 8px;
+  background-color: #ffffff;
+  padding: 6px;
+}

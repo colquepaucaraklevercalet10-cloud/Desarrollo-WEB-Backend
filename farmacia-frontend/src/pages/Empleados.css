@@ -1,0 +1,254 @@
+.empleados-container {
+  width: 100%;
+}
+
+.empleados-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.btn-nuevo-emp {
+  background-color: var(--primary);
+  color: #ffffff;
+  border: none;
+  padding: 9px 16px;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-nuevo-emp:hover {
+  background-color: var(--primary-hover);
+}
+
+.tabla-emp-panel {
+  background: #ffffff;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  overflow-x: auto;
+}
+
+.tabla-empleados {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-variant-numeric: tabular-nums;
+}
+
+.tabla-empleados th {
+  padding: 11px 14px;
+  font-size: 0.73rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-light);
+  background-color: var(--panel-bg);
+  border-bottom: 1px solid var(--border-color);
+}
+
+.tabla-empleados td {
+  padding: 12px 14px;
+  border-bottom: 1px solid #eef6f5;
+  font-size: 0.88rem;
+  color: var(--text-main);
+  vertical-align: middle;
+}
+
+.tabla-empleados tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.tabla-empleados tbody tr:hover {
+  background-color: #f8fcfc;
+}
+
+.emp-nombre {
+  font-weight: 600;
+  color: var(--text-main);
+}
+
+.emp-turno {
+  color: var(--text-light);
+}
+
+.badge-activo,
+.badge-inactivo {
+  display: inline-block;
+  padding: 3px 9px;
+  border-radius: 5px;
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
+.badge-activo {
+  background-color: var(--primary-soft);
+  color: var(--primary-dark);
+  border: 1px solid var(--primary-border);
+}
+
+.badge-inactivo {
+  background-color: var(--danger-soft);
+  color: var(--danger);
+  border: 1px solid #fecaca;
+}
+
+.pedido-acciones {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.btn-editar-emp {
+  padding: 6px 12px;
+  background-color: #ffffff;
+  color: var(--text-main);
+  border: 1px solid var(--border-strong);
+  border-radius: 5px;
+  font-size: 0.82rem;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.btn-editar-emp:hover {
+  background-color: var(--primary-soft);
+  color: var(--primary-dark);
+  border-color: var(--primary);
+}
+
+.btn-anular {
+  padding: 6px 12px;
+  background-color: #ffffff;
+  color: var(--danger);
+  border: 1px solid #fecaca;
+  border-radius: 5px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-anular:hover {
+  background-color: var(--danger-soft);
+}
+
+.emp-modal-fondo {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(15, 23, 42, 0.42);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 100;
+  padding: 16px;
+}
+
+.emp-modal-caja {
+  background: #ffffff;
+  padding: 24px 26px;
+  border-radius: 8px;
+  border: 1px solid var(--border-color);
+  border-top: 3px solid var(--primary);
+  width: 100%;
+  max-width: 500px;
+  box-shadow: 0 12px 28px rgba(15, 23, 42, 0.14);
+}
+
+.emp-modal-caja h3 {
+  color: var(--text-main);
+  font-size: 1.05rem;
+  font-weight: 700;
+  padding-bottom: 14px;
+  margin-bottom: 18px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.emp-modal-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.emp-campo-doble {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.emp-campo {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.emp-campo label {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--text-light);
+}
+
+.emp-campo input,
+.emp-campo select {
+  width: 100%;
+  padding: 9px 11px;
+  border: 1px solid var(--border-strong);
+  border-radius: 6px;
+  font-size: 0.88rem;
+  color: var(--text-main);
+  background-color: #ffffff;
+  outline: none;
+}
+
+.emp-campo input:focus,
+.emp-campo select:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(0, 212, 200, 0.16);
+}
+
+.emp-modal-acciones {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 8px;
+  padding-top: 14px;
+  border-top: 1px solid var(--border-color);
+}
+
+.btn-emp-cancelar {
+  background-color: #ffffff;
+  color: var(--text-main);
+  border: 1px solid var(--border-strong);
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-size: 0.86rem;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.btn-emp-cancelar:hover {
+  background-color: var(--panel-bg);
+}
+
+.btn-emp-guardar {
+  background-color: var(--primary);
+  color: #ffffff;
+  border: none;
+  padding: 8px 18px;
+  border-radius: 6px;
+  font-size: 0.86rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-emp-guardar:hover {
+  background-color: var(--primary-hover);
+}
+
+@media (max-width: 640px) {
+  .emp-campo-doble {
+    grid-template-columns: 1fr;
+  }
+}
